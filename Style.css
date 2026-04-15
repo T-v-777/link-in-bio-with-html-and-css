@@ -1,0 +1,80 @@
+*, *::before, *::after {
+    box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Sekuya", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-image: url('stars.jpg')
+}
+
+div{
+    background-color: white;
+    border-radius: 20px;
+    padding: 50px 70px;
+    width: 90%;
+    max-width: 700px; 
+}
+
+img{
+    width: 150px;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+h3{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: white; 
+    display: block;
+    text-align: center;
+    margin-bottom: 7px;
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+a:hover {
+    transform: translateY(-6px) scale(1.04);
+    box-shadow: 0 12px 28px black;
+    background-color: white;
+    color: black;
+}
+
+.g{
+    background-color: black;
+    border-radius: 12px;
+    padding: 7px;
+}
+
+.i{
+    background-color: black;
+    border-radius: 12px;
+    padding: 7px;
+}
+
+.k{
+    background-color: black;
+    border-radius: 12px;
+    padding: 7px;
+}
+
+.x{
+    background-color: black;
+    border-radius: 12px;
+    padding: 7px;
+}
