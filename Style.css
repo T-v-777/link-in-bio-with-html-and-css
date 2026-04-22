@@ -40,6 +40,9 @@ p{
 }
 
 a{
+    background-color: black;
+    border-radius: 12px;
+    padding: 7px;
     text-decoration: none;
     color: white; 
     display: block;
@@ -53,28 +56,4 @@ a:hover {
     box-shadow: 0 12px 28px black;
     background-color: white;
     color: black;
-}
-
-.g{
-    background-color: black;
-    border-radius: 12px;
-    padding: 7px;
-}
-
-.i{
-    background-color: black;
-    border-radius: 12px;
-    padding: 7px;
-}
-
-.k{
-    background-color: black;
-    border-radius: 12px;
-    padding: 7px;
-}
-
-.x{
-    background-color: black;
-    border-radius: 12px;
-    padding: 7px;
 }
